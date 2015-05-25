@@ -1,1 +1,0 @@
-https://github.com/lasse-it/SMART/wiki/_new#
